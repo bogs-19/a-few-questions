@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+    font-family: "Space Grotesk", sans-serif;
+
+    --black: #111111;
+    --white: #f5f3ed;
+    --lime: #bdf34d;
+    --pink: #fa7da8;
+    --purple: #7952ec;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--white);
+    color: var(--black);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Neo Brutalism */
+
+.brutal-border {
+    border: 2px solid var(--black);
+}
+
+.brutal-shadow {
+    box-shadow: 5px 5px 0 var(--black);
+}
+
+.brutal-button {
+    border: 2px solid var(--black);
+    box-shadow: 4px 4px 0 var(--black);
+    transition: all 0.15s ease;
+}
+
+.brutal-button:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--black);
+}
+
+.grid-background {
+    background-image:
+        linear-gradient(#11111120 1px, transparent 1px),
+        linear-gradient(90deg, #11111120 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+.mono-text {
+    font-family: "DM Mono", monospace;
+}
